@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Easy Aptitude – Free Aptitude Practice: Maths, English & Reasoning Quizzes</title>
+<meta name="description" content="Free aptitude practice for students: simple explanations, rules and quizzes on maths, English and reasoning topics, plus a final exam-style quiz.">
+<style>
+:root{color-scheme:light dark;--bg:#eef4ff;--card:#fff;--ink:#111;--btn:#1d4ed8;--nav:#475569}
+@media(prefers-color-scheme:dark){:root{--bg:#0f172a;--card:#1e293b;--ink:#f1f5f9}}
+body{font-family:Arial,sans-serif;max-width:500px;margin:auto;padding:16px;background:var(--bg);color:var(--ink);line-height:1.6}
+h1,h2{text-align:center}
+button{display:block;width:100%;padding:12px;margin:6px 0;font-size:17px;border:0;border-radius:10px;background:var(--btn);color:#fff}
+button.nav{background:var(--nav)}
+button.right{background:#15803d}button.wrong{background:#b91c1c}
+.box{background:var(--card);padding:12px;border-radius:10px;margin:8px 0;white-space:pre-line}
+
+body{background:linear-gradient(#e0ecff,#f6f9ff) fixed}
+h1{background:linear-gradient(135deg,#1d4ed8,#7c3aed);color:#fff;padding:16px;border-radius:14px;font-size:26px}
+h2{color:#1e3a8a}
+.box{border-left:5px solid #1d4ed8;box-shadow:0 2px 8px #0000001a}
+button{box-shadow:0 2px 6px #0000002a;transition:transform .1s}
+button:active{transform:scale(.97)}
+@media(prefers-color-scheme:dark){body{background:#0f172a}h2{color:#bfdbfe}}
+</style>
+</head>
+<body>
+<h1>Easy Aptitude</h1>
+<div id="page"></div>
+<noscript><p>Easy Aptitude teaches maths, English and reasoning topics with simple explanations and practice quizzes. Please turn on JavaScript to use it.</p></noscript>
+<script>
+// Topic~Meaning~Rule~Question~Correct~Wrong~Wrong~Solution
+const data={
+"🔢 Maths (Quants)":`Number System~Study of numbers and their patterns~Last digits of powers of 7 repeat: 7, 9, 3, 1~Last digit of 7^4?~1~7~9~7, 49, 343, 2401. The last digit is 1
+LCM and HCF~LCM is the smallest common multiple. HCF is the biggest common factor~List the multiples or factors~LCM of 12 and 18?~36~6~72~12, 24, 36 and 18, 36. First common is 36
+Pipes and Cisterns~Pipes filling or emptying a tank~Add filling work, subtract emptying work~A fills in 6 h, B empties in 12 h. Both open. Time to fill?~12 h~4 h~18 h~1/6 − 1/12 = 1/12, so 12 hours
+Time, Speed, Distance~How fast something travels~Speed = Distance ÷ Time~150 km in 3 hours. Speed?~50 km/h~45 km/h~60 km/h~150 ÷ 3 = 50
+Trains, Boats, Streams~Speed of trains, and boats in flowing water~km/h × 5/18 = m/s~100 m train at 36 km/h crosses a pole in?~10 s~36 s~5 s~36 × 5/18 = 10 m/s. 100 ÷ 10 = 10 s
+Percentages~Parts out of 100~x% of N = N × x ÷ 100~20% of 250?~50~40~60~250 × 20 ÷ 100 = 50
+Ratio and Partnership~Comparing and sharing amounts~Divide using total parts~Divide 500 in 2:3. First share?~200~300~250~Total parts 5. One part 100. 2 × 100 = 200
+Mixtures and Alligation~Mixing things of different prices~Cheap : Costly = (Costly − Mean) : (Mean − Cheap)~Mix ₹20 and ₹30 rice to get ₹24. Ratio?~3:2~2:3~1:1~(30 − 24) : (24 − 20) = 6:4 = 3:2
+Algebra~Finding an unknown value~Do the same on both sides~2x + 5 = 17. x = ?~6~11~7~2x = 12, so x = 6
+Ages~Finding the ages of people~Take the smaller age as x~Father is 3 times son. Total is 48. Son's age?~12~16~36~x + 3x = 48, so x = 12
+Profit and Loss~Money gained or lost in selling~Profit % = Profit ÷ Cost × 100~Cost 400, selling 500. Profit %?~25~20~100~Profit 100. 100 ÷ 400 × 100 = 25
+Simple and Compound Interest~Extra money paid on a loan or saving~Compound interest adds interest on interest~Compound interest on 1000 at 10% for 2 years?~210~200~121~Year 1: 100. Year 2: 110. Total 210
+Height and Distance~Using angles to find heights~tan(angle) = Height ÷ Distance~20 m from a tower, angle 45°. Height?~20 m~10 m~40 m~tan 45° = 1, so height = 20 m
+AP and GP~AP adds the same number. GP multiplies by the same number~AP term = a + (n − 1)d~10th term of 2, 5, 8?~29~32~26~2 + 9 × 3 = 29
+Permutation and Combination~Counting arrangements and selections~n different items arrange in n! ways~Ways to arrange CAT?~6~3~9~3 × 2 × 1 = 6
+Probability~Chance of something happening~Wanted outcomes ÷ All outcomes~Chance of an even number on a die?~1/2~1/3~1/6~Even: 2, 4, 6. So 3/6 = 1/2
+Clocks~Angle between clock hands~Angle = difference of 30×H and 5.5×M~Angle at 3:30?~75°~90°~60°~5.5 × 30 = 165. 165 − 90 = 75
+Calendars~Finding the day of a date~Days repeat every 7 days~1 Jan is Monday. 15 Jan is?~Monday~Sunday~Tuesday~14 days later is exactly 2 weeks
+Simplification~Solving a long calculation~Brackets, then division and multiplication, then add and subtract~8 + 4 × 3 − 6 ÷ 2 = ?~17~15~33~8 + 12 − 3 = 17`,
+"📖 English (Verbal)":`Sentence Rearrangement~Putting parts in the correct order~Find the opening part first~P: he went home. Q: After work, R: and slept.~QPR~PQR~RQP~After work, he went home and slept
+Error Detection~Finding the grammar mistake~He, she, it take "doesn't"~Wrong word: She don't like tea.~don't~She~tea~Correct: She doesn't like tea
+Sentence Completion~Finishing a sentence sensibly~"so" shows a result~He worked hard, ___ he passed.~so~but~or~Passing is the result of hard work
+Fill in the Blanks~Choosing the missing word~Learn common word pairs~She is good ___ maths.~at~in~on~We say "good at"
+Comprehension~Reading a passage and answering~Read the question first~Ravi studies daily, so he is confident. Why?~Daily study~Luck~Good sleep~The word "so" points to the reason
+Idioms and Phrases~Phrases with a hidden meaning~Do not read word by word~"A piece of cake" means?~Very easy~A sweet~A small part~It describes an easy task
+Essay Writing~Writing about a topic~Introduction, body, conclusion~What comes first in an essay?~Introduction~Conclusion~Examples~The introduction presents the topic`,
+"🧠 Reasoning":`Coding Decoding~Finding a secret letter pattern~Check how each letter shifts~If CAT = DBU, then DOG = ?~EPH~CNF~EOH~Each letter moves one step forward
+Blood Relation~Finding how people are related~Draw a family tree~A is the sister of B's father. A is B's?~Aunt~Mother~Sister~Father's sister is an aunt
+Direction~Following turns and distances~Draw the path~Go 3 km north, 4 km east. Distance from start?~5 km~7 km~1 km~Square root of (9 + 16) = 5
+Number Series~Finding the next number~Check the differences~2, 6, 12, 20, ?~30~28~32~Differences 4, 6, 8, then 10
+Odd One Out~Finding what does not match~Find what the others share~Odd one: 3, 5, 7, 9~9~3~7~9 is not a prime number
+Seating Arrangement~Placing people in order~Draw blank seats~A is left of B, C is right of B. Who is in the middle?~B~A~C~The order is A, B, C
+Visual Reasoning~Finding patterns in shapes~Turn one step at a time~An up arrow turns 90° clockwise. It points?~Right~Left~Down~Clockwise from up is right
+Statement and Conclusion~Deciding what must be true~Use only the given facts~All cats are animals. Tom is a cat. So?~Tom is an animal~All animals are cats~Tom is a dog~Tom is a cat, and every cat is an animal`};
+
+// Detailed explanations, same order as the topics
+const more={
+"🔢 Maths (Quants)":`Numbers can be even, odd, prime or composite. Big powers look hard, but their last digits follow a short cycle. Divide the power by the cycle length to find your place in it.
+Use LCM when events repeat and you want to know when they happen together. Use HCF when you split things into the largest equal groups.
+Think of the tank as 1 whole job. A pipe that fills in 6 hours does 1/6 of the job each hour. A leak undoes some of that work.
+Speed tells the distance covered in one unit of time. From the same formula, Distance = Speed × Time and Time = Distance ÷ Speed. Keep units matching.
+A train crossing a pole travels its own length. Crossing a platform, add both lengths. A boat's speed is added to the stream going down and subtracted going up.
+Percent means "per hundred". So 20% is 20/100 or 1/5. Learning common fractions makes these sums much faster.
+A ratio 2:3 means 2 parts and 3 parts, 5 in total. Find the value of one part first. In partnership, profit is shared by money × time.
+Alligation is a shortcut to find the mixing ratio. The mean price always lies between the cheap and costly prices.
+A letter stands for the number you do not know. Turn the words into an equation, then move everything else away from the letter.
+Write each age using x. Remember that after 5 years everyone is 5 years older, but the age difference never changes.
+Cost price is what you pay and selling price is what you get. Profit and loss percentages are worked on cost price unless stated otherwise.
+Simple interest is P × R × T ÷ 100 and stays the same each year. Compound interest grows because each year starts with a bigger amount.
+The height, ground and line of sight make a right triangle. Draw it first. Remember tan 30° = 1/√3, tan 45° = 1 and tan 60° = √3.
+In 2, 5, 8 the common difference d is 3 and the first term a is 2. In a GP such as 2, 4, 8, each term is multiplied by a common ratio.
+Use permutation when order matters, like a password. Use combination when order does not matter, like choosing a team.
+Probability is always from 0 (impossible) to 1 (certain). First list every outcome, then count the ones you want.
+The minute hand moves 6° per minute. The hour hand moves 0.5° per minute, so it is not exactly on the number at 3:30.
+An ordinary year has 1 extra day beyond 52 weeks and a leap year has 2. Divide the gap in days by 7 and use the remainder.
+Follow the order step by step. Division and multiplication are done left to right, and so are addition and subtraction.`,
+"📖 English (Verbal)":`Look for a part that can start a sentence. Then use linking words such as "and", "but" or a pronoun to join the rest.
+Check the subject and verb first, then tense, articles and prepositions. A single subject usually needs a single verb.
+Read the whole sentence and decide how the two parts connect: result, contrast, reason or choice.
+Guess your own word before looking at the options. Grammar and meaning must both fit.
+Read the question, then find the matching line in the passage. Answer from the passage only, not from your own opinion.
+An idiom's meaning differs from its words. Learn a few each day with an example sentence.
+Make a short outline before writing. Keep one main idea per paragraph and end by summing up.`,
+"🧠 Reasoning":`Write the alphabet with positions from 1 to 26. Compare each letter with its code to find the shift.
+Start from one person and build step by step. Put each generation on its own line.
+Mark north at the top. Draw every turn, then use Pythagoras for the straight distance.
+Check differences, then multiplication, squares and cubes. Sometimes two series are mixed together.
+Look for a shared property such as prime, even, square or category. One item will not fit.
+Place the most certain clue first. Decide which way people face before using left and right.
+Watch one feature at a time: rotation, position, count or shading.
+Accept the statements as true even if they sound odd. A conclusion must follow every time, not just sometimes.`};
+
+let quiz=[];
+
+const page=document.getElementById("page");
+function add(text,action,cls){const b=document.createElement("button");b.textContent=text;b.className=cls||"";b.onclick=action;page.appendChild(b);return b}
+function box(text){const d=document.createElement("div");d.className="box";d.textContent=text;page.appendChild(d);return d}
+function clear(title){page.innerHTML=`<h2>${title}</h2>`;scrollTo(0,0)}
+function ask(q,c,w1,w2,sol,done){
+  box("❓ "+q);
+  const btns=[c,w1,w2].sort(()=>Math.random()-.5).map(o=>add(o,()=>{
+    btns.forEach(b=>{b.disabled=true;if(b.textContent===c)b.className="right"});
+    const ok=o===c;
+    if(!ok)btns.find(b=>b.textContent===o).className="wrong";
+    note.textContent=(ok?"✅ Correct! ":"❌ Not correct. Answer: "+c+". ")+"How: "+sol;
+    if(done)done(ok);
+  }));
+  const note=box("👆 Tap your answer");
+}
+function home(){
+  clear("Start here");
+  box("Choose a subject, learn the topics, then take the final quiz.");
+  Object.keys(data).forEach(s=>add(s,()=>subject(s)));
+  add("🏁 Final quiz",finalMenu);
+}
+function finalMenu(){
+  clear("Final quiz");
+  box("Pick a level. You get 20 questions from different topics.");
+  add("⭐ Level 1 – Easy",()=>run(0,0,1));
+  add("⭐⭐ Level 2 – Medium",()=>run(0,0,2));
+  add("⭐⭐⭐ Level 3 – Hard",()=>run(0,0,3));
+  add("🎲 Mixed levels",()=>run(0,0,0));
+  add("⬅ Home",home,"nav");
+}
+function subject(s){
+  clear(s);
+  data[s].split("\n").forEach((l,i)=>add(`${i+1}. ${l.split("~")[0]}`,()=>topic(s,i)));
+  add("⬅ Home",home,"nav");
+}
+function topic(s,i){
+  const list=data[s].split("\n");
+  const [name,meaning,rule,q,c,w1,w2,sol]=list[i].split("~");
+  clear(name);
+  box("📌 Meaning: "+meaning);
+  box("📖 Understand: "+more[s].split("\n")[i]);
+  box("🔑 Key points:\n"+points[s].split("\n")[i].split("|").map(x=>"• "+x).join("\n"));
+  box("📏 Rule: "+rule);
+  box("💡 Tip: "+tips[s].split("\n")[i]);
+  ask(q,c,w1,w2,sol);
+  add("📝 Topic quiz",()=>startQuiz(s,i));
+  if(i+1<list.length)add("Next topic ➡",()=>topic(s,i+1),"nav");
+  add("⬅ All topics",()=>subject(s),"nav");
+}
+function run(i,score,L){
+  if(i===0)quiz=buildFinal(L);
+  if(i===quiz.length){
+    clear("Your score");box(`${score} out of ${quiz.length} correct`);
+    add("Try again",()=>run(0,0,L));add("🎚 Change level",finalMenu);add("⬅ Home",home,"nav");return;
+  }
+  clear(`Question ${i+1} of ${quiz.length}`);
+  ask(...quiz[i],ok=>{
+    add(i+1<quiz.length?"Next ➡":"See score",()=>run(i+1,score+(ok?1:0),L),"nav");
+  });
+  add("⬅ Home",home,"nav");
+}
+
+// Maths, coding, direction, series: new numbers every time
+const r=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const pick=a=>a[r(0,a.length-1)];
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+function num(q,a,sol,u=""){
+  const k=Math.max(1,Math.round(a/10)),set=new Set();
+  while(set.size<2){const w=a+pick([-2,-1,1,2])*k;if(w>=0)set.add(w)}
+  return [q,a+u,...[...set].map(w=>w+u),sol];
+}
+const probPools=[
+[["Chance of an odd number on a die?","1/2","1/3","1/6","3 of 6"],["Chance of a number above 4 on a die?","1/3","1/2","2/3","5 and 6"],["Chance of 6 on a die?","1/6","1/3","1/2","1 of 6"],["Chance of a king from 52 cards?","1/13","1/52","1/4","4 of 52"],["Two coins. Chance of two heads?","1/4","1/2","3/4","Only HH"],["Chance of a heart from 52 cards?","1/4","1/13","1/2","13 of 52"]],
+[["Two dice. Chance of sum 7?","1/6","1/12","1/36","6 of 36"],["Chance of a red card from 52?","1/2","1/4","1/13","26 of 52"],["Bag: 3 red, 2 blue. Chance of red?","3/5","2/5","1/2","3 of 5"],["Three coins. Chance of exactly one head?","3/8","1/8","1/2","3 of 8"],["Chance of a prime on a die?","1/2","1/3","2/3","2, 3, 5"],["Chance of an ace or king from 52?","2/13","1/13","1/26","8 of 52"]],
+[["Two dice. Chance of sum 9?","1/9","1/6","1/12","4 of 36"],["Two coins and a die. Chance of two heads and a 6?","1/24","1/12","1/6","1/4 × 1/6"],["Bag: 4 red, 6 blue. Two drawn with replacement. Chance both red?","4/25","2/5","16/25","2/5 × 2/5"],["Two dice. Chance of sum less than 4?","1/12","1/6","1/9","3 of 36"],["Chance a leap year has 53 Sundays?","2/7","1/7","3/7","Two odd days, so 2 of 7"],["Three coins. Chance of at least one head?","7/8","1/8","3/4","1 − 1/8"]]
+];
+const gen={
+"Number System":L=>{const d=pick(L===1?[2,3]:L===2?[2,3,7,8]:[2,3,4,7,8,9]),n=r(...[[4,12],[13,40],[41,150]][L-1]);let x=1;for(let i=0;i<n;i++)x=x*d%10;const w=[1,2,3,4,6,7,8,9].filter(v=>v!==x).sort(()=>Math.random()-.5);return [`Last digit of ${d}^${n}?`,""+x,""+w[0],""+w[1],"The last digits repeat in a short cycle"]},
+"LCM and HCF":L=>{const g=r(2,3+2*L),a=g*r(2,3+L),b=g*pick(L===1?[5,7]:[7,9,11,13]),h=gcd(a,b);return pick([()=>num(`HCF of ${a} and ${b}?`,h,"Biggest number dividing both"),()=>num(`LCM of ${a} and ${b}?`,a*b/h,`${a} × ${b} ÷ HCF ${h}`)])()},
+"Pipes and Cisterns":L=>{const [a,b,t]=pick([[[6,12,12],[4,12,6],[10,15,30],[12,18,36],[8,24,12],[6,9,18],[5,10,10],[4,6,12]],[[15,20,60],[9,18,18],[20,30,60],[10,12,60],[16,24,48],[12,20,30],[8,24,12],[6,9,18]],[[12,16,48],[18,24,72],[14,21,42],[20,24,120],[21,28,84],[24,30,120],[15,20,60],[10,12,60]]][L-1]);return num(`A fills in ${a} h, B empties in ${b} h. Both open. Time to fill?`,t,`1/${a} − 1/${b} = 1/${t}`," h")},
+"Time, Speed, Distance":L=>{if(L===3){const [x,y,t]=pick([[40,60,48],[30,45,36],[60,90,72],[20,30,24],[40,24,30],[50,75,60],[45,90,60],[30,60,40]]);return num(`A man goes at ${x} km/h and returns at ${y} km/h. Average speed?`,t,"2ab ÷ (a + b)"," km/h")}
+const v=L===1?r(20,60):r(40,90),t=L===1?r(2,5):r(3,8);
+if(L===2&&r(0,1))return num(`Speed ${v} km/h, time ${t} hours. Distance?`,v*t,`${v} × ${t}`," km");
+return num(`${v*t} km in ${t} hours. Speed?`,v,`${v*t} ÷ ${t}`," km/h")},
+"Trains, Boats, Streams":L=>{const k=r(2,5);if(L===3){const a=r(2,6),b=r(2,8);return num(`A ${5*k*a} m train at ${18*k} km/h crosses a ${5*k*b} m platform in?`,a+b,`Distance ${5*k*(a+b)} m, speed ${5*k} m/s`," s")}const t=L===1?r(5,10):r(5,20);return num(`${5*k*t} m train at ${18*k} km/h crosses a pole in?`,t,`Speed ${5*k} m/s, then length ÷ speed`," s")},
+"Percentages":L=>{if(L===3){const x=pick([10,20,25,50]),n=20*r(5,30),v=n*(100+x)/100;return num(`After a ${x}% rise, a value is ${v}. Original value?`,n,`${v} ÷ ${(100+x)/100}`)}const x=L===1?10*r(1,5):5*r(1,15),n=L===1?100*r(1,5):20*r(5,30);return num(`${x}% of ${n}?`,x*n/100,`${n} × ${x} ÷ 100`)},
+"Ratio and Partnership":L=>{const k=10*r(2,20);if(L===3){const a=r(1,3),b=a+r(1,2),c=b+r(1,3);return num(`Divide ${(a+b+c)*k} in ${a}:${b}:${c}. Largest share?`,c*k,`One part is ${k}`)}const a=r(1,4),b=a+r(1,3);if(L===2)return num(`Divide ${(a+b)*k} in ${a}:${b}. Difference between the shares?`,(b-a)*k,`One part is ${k}`);return num(`Divide ${(a+b)*k} in ${a}:${b}. First share?`,a*k,`One part is ${k}`)},
+"Mixtures and Alligation":L=>{const c=r(10,30),m=L*2,x=r(1,m),y=x+r(1,m),g=gcd(x,y);return [`Mix ₹${c} and ₹${c+x+y} rice to get ₹${c+x}. Cheap : Costly?`,`${y/g}:${x/g}`,`${x/g}:${y/g}`,"1:1",`${y} : ${x}, then simplify`]},
+"Algebra":L=>{const x=r(2,15);if(L===3){const a=r(3,9),c=r(2,a-1),b=r(1,20),d=(a-c)*x+b;return num(`${a}x + ${b} = ${c}x + ${d}. x = ?`,x,`${a-c}x = ${d-b}`)}const a=r(2,L===1?5:9),b=r(1,L===1?10:20);return num(`${a}x + ${b} = ${a*x+b}. x = ?`,x,`${a}x = ${a*x}`)},
+"Ages":L=>{const k=r(2,L===1?3:4),x=r(5,15);if(L===3){const n=r(2,6);return num(`Father is ${k} times son. After ${n} years the total of their ages is ${(k+1)*x+2*n}. Son's age now?`,x,`Total now is ${(k+1)*x}`)}return num(`Father is ${k} times son. Total is ${(k+1)*x}. Son's age?`,x,`${k+1}x = ${(k+1)*x}`)},
+"Profit and Loss":L=>{const c=100*r(2,9);if(L===3){const x=5*r(2,6),s=c*(100-x)/100;return num(`Sold at ${x}% loss for ${s}. Cost price?`,c,`${s} ÷ ${(100-x)/100}`)}const x=5*r(2,L===1?6:10);return num(`Cost ${c}, selling ${c+c*x/100}. Profit %?`,x,"Profit ÷ Cost × 100","%")},
+"Simple and Compound Interest":L=>{const P=1000*r(1,9),R=pick([10,20]);if(L===3)return num(`Difference between CI and SI on ${P} at ${R}% for 2 years?`,P*R*R/10000,"P × (R/100)²");if(L===1)return num(`Simple interest on ${P} at ${R}% for 2 years?`,P*R*2/100,"P × R × T ÷ 100");const ci=P*R*(200+R)/10000;return pick([()=>num(`Compound interest on ${P} at ${R}% for 2 years?`,ci,"Add the second year's interest on the new amount"),()=>num(`Simple interest on ${P} at ${R}% for 3 years?`,P*R*3/100,"P × R × T ÷ 100")])()},
+"Height and Distance":L=>{const h=r(10,90);if(L===1)return num(`${h} m from a tower, angle 45°. Height?`,h,"tan 45° = 1"," m");if(L===2)return [`${h} m from a tower, angle 60°. Height?`,`${h}√3 m`,`${h} m`,`${h}/√3 m`,"tan 60° = √3"];return [`From the top of a ${h} m tower, the angle of depression of a boat is 30°. Distance of the boat?`,`${h}√3 m`,`${h} m`,`${h}/√3 m`,"tan 30° = 1/√3, so distance = h√3"]},
+"AP and GP":L=>{const a=r(1,9),d=r(2,L===1?5:9);if(L===3){const n=2*r(4,8);return num(`Sum of first ${n} terms of AP ${a}, ${a+d}, ${a+2*d}?`,n*(2*a+(n-1)*d)/2,"n/2 × (2a + (n − 1)d)")}const n=L===1?r(5,10):r(8,20);return num(`AP ${a}, ${a+d}, ${a+2*d}. Term ${n}?`,a+(n-1)*d,`${a} + ${n-1} × ${d}`)},
+"Permutation and Combination":L=>{if(L===3){const [n,k,v]=pick([[5,2,10],[6,2,15],[6,3,20],[7,3,35],[8,2,28],[8,3,56],[10,2,45],[7,2,21]]);return num(`Ways to choose ${k} people from ${n}?`,v,`${n}C${k} = ${v}`)}const w=pick(L===1?["CAT","DOG","SUN","PEN","BAG"]:["FISH","BIRD","TRAIN","MANGO","BRICK","PLANET","STORM"]);let f=1;for(let i=2;i<=w.length;i++)f*=i;return num(`Ways to arrange ${w}?`,f,`${w.length}! = ${f}`)},
+"Probability":L=>pick(probPools[L-1]),
+"Clocks":L=>{const h=r(1,11),m=L===1?0:L===2?10*r(0,5):5*r(1,11);let a=Math.abs(30*h-5.5*m);if(a>180)a=360-a;return num(`Angle at ${h}:${String(m).padStart(2,"0")}?`,a,"Difference of 30×H and 5.5×M, taking the smaller angle","°")},
+"Calendars":L=>{const D=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],s=r(0,6);if(L===3){const n=r(30,365),a=(s+n)%7;return [`Today is ${D[s]}. What day after ${n} days?`,D[a],D[(a+1)%7],D[(a+6)%7],`${n} ÷ 7 leaves remainder ${n%7}`]}const n=L===1?r(8,15):r(16,31),a=(s+n-1)%7;return [`1 Jan is ${D[s]}. ${n} Jan is?`,D[a],D[(a+1)%7],D[(a+6)%7],`${n-1} days later, remainder ${(n-1)%7}`]},
+"Simplification":L=>{const a=r(5,20),b=r(2,9),c=r(2,9),e=r(2,5),q=r(1,b);if(L===3)return num(`(${a} + ${b}) × ${c} − ${q*e} ÷ ${e} = ?`,(a+b)*c-q,`${a+b} × ${c} − ${q}`);if(L===1)return num(`${a} + ${b} × ${c} = ?`,a+b*c,`${a} + ${b*c}`);return num(`${a} + ${b} × ${c} − ${q*e} ÷ ${e} = ?`,a+b*c-q,`${a} + ${b*c} − ${q}`)},
+"Coding Decoding":L=>{const w=pick(L===1?["DOG","PEN","SUN","CUP","BAG","HEN"]:["DOG","PEN","SUN","CUP","MAP","BAT","FISH","BIRD"]),k=L===1?1:r(1,3),f=n=>[...w].map(c=>String.fromCharCode((c.charCodeAt(0)-65+n+26)%26+65)).join("");if(L===3)return [`If A=Z, B=Y, C=X, then ${w} = ?`,[...w].map(c=>String.fromCharCode(155-c.charCodeAt(0))).join(""),f(1),f(-1),"Each letter becomes its opposite: A↔Z, B↔Y"];return [`Each letter moves ${k} forward. ${w} = ?`,f(k),f(k+1),f(-k),`Shift every letter by ${k}`]},
+"Direction":L=>{if(L===3){const [x,y,z,c]=pick([[10,6,2,10],[12,15,4,17],[9,12,4,13],[15,16,3,20],[14,12,5,15],[18,20,3,25],[18,8,3,17],[10,8,4,10]]);return num(`Go ${x} km north, ${y} km east, then ${z} km south. Distance from start?`,c,`Net north ${x-z}, so √(${(x-z)**2} + ${y*y})`," km")}const [a,b,c]=pick(L===1?[[3,4,5],[6,8,10],[5,12,13]]:[[3,4,5],[6,8,10],[5,12,13],[8,15,17],[9,12,15],[12,16,20]]);const [p,q]=r(0,1)?[a,b]:[b,a];return num(`Go ${p} km north, ${q} km east. Distance from start?`,c,`√(${p*p} + ${q*q})`," km")},
+"Number Series":L=>{const a=r(1,9),t=[a];if(L===3){if(r(0,1)){const m=r(2,3);for(let i=0;i<4;i++)t.push(t[i]*m);return num(`${t.slice(0,4).join(", ")}, ?`,t[4],`Each term is multiplied by ${m}`)}const c=r(1,9),n0=r(1,6),s=[0,1,2,3,4].map(i=>(n0+i)**2+c);return num(`${s.slice(0,4).join(", ")}, ?`,s[4],`Squares of consecutive numbers plus ${c}`)}const d=r(2,6);for(let i=0;i<4;i++)t.push(t[i]+d+(L===2?2*i:0));return num(`${t.slice(0,4).join(", ")}, ?`,t[4],L===2?"The differences go up by 2":"Add the same number each time")}
+};
+
+// Other topics, Level 1: Question~Correct~Wrong~Wrong~Solution
+const bank={
+"Sentence Rearrangement":`P: to school. Q: Ravi R: walks~QRP~PQR~RPQ~Ravi walks to school
+P: it rained, Q: Because R: we stayed in.~QPR~PQR~RQP~Because it rained, we stayed in
+P: a letter Q: She R: wrote~QRP~PRQ~RQP~She wrote a letter
+P: the bus Q: He missed R: this morning.~QPR~PQR~RPQ~He missed the bus this morning`,
+"Error Detection":`Wrong word: He go to work daily.~go~to~daily~Say "goes"
+Wrong word: They was late.~was~They~late~Say "were"
+Wrong word: I saw a elephant.~a~saw~elephant~Say "an"
+Wrong word: She is taller then me.~then~taller~me~Say "than"`,
+"Sentence Completion":`It was raining, ___ we took an umbrella.~so~but~or~It shows a result
+He is poor ___ honest.~but~so~because~It shows contrast
+She stayed home ___ she was ill.~because~but~or~It gives a reason
+Hurry up, ___ you will be late.~or~and~so~It shows what happens otherwise`,
+"Fill in the Blanks":`He is interested ___ music.~in~on~at~"Interested in"
+I am afraid ___ dogs.~of~from~with~"Afraid of"
+She depends ___ her parents.~on~of~in~"Depend on"
+We arrived ___ the station.~at~to~on~"Arrive at"`,
+"Comprehension":`Meena carried a coat because it was cold. Why the coat?~Cold weather~Rain~Fashion~"Because" gives the reason
+Sam practised daily and won the race. What helped?~Practice~Luck~New shoes~The passage mentions practice
+The shop is closed on Sundays. When can't you buy there?~Sunday~Monday~Friday~Stated directly
+Anu reads more than Raj. Who reads less?~Raj~Anu~Both equally~The opposite of more`,
+"Idioms and Phrases":`"Once in a blue moon" means?~Very rarely~Every night~At sunset~It hardly happens
+"Under the weather" means?~Feeling ill~Outdoors~Very cold~It means unwell
+"Spill the beans" means?~Reveal a secret~Waste food~Cook quickly~To tell what was hidden
+"Burn the midnight oil" means?~Work late~Waste fuel~Sleep early~To study or work at night`,
+"Essay Writing":`Where do you sum up the main points?~Conclusion~Introduction~Title~The ending sums up
+Where do examples usually go?~Body~Title~Conclusion~The body supports the idea
+How many main ideas per paragraph?~One~Three~Five~It keeps writing clear
+What should you do before writing?~Make an outline~Write the ending~Count pages~An outline organises ideas`,
+"Blood Relation":`Your mother's brother is your?~Uncle~Cousin~Nephew~Mother's brother
+Your father's father is your?~Grandfather~Uncle~Brother~One generation above father
+Your sister's son is your?~Nephew~Niece~Cousin~A sibling's son
+Your uncle's daughter is your?~Cousin~Niece~Aunt~Child of an uncle`,
+"Odd One Out":`Odd one: Apple, Mango, Potato, Banana~Potato~Apple~Mango~The others are fruits
+Odd one: 4, 9, 16, 20~20~9~16~The others are squares
+Odd one: Dog, Cat, Cow, Crow~Crow~Cow~Dog~A crow is a bird
+Odd one: 2, 4, 6, 9~9~2~6~The others are even`,
+"Seating Arrangement":`P is right of Q. R is right of P. Who is in the middle?~P~Q~R~Order is Q, P, R
+X is left of Y. Z is left of X. Who is at the right end?~Y~X~Z~Order is Z, X, Y
+M is between K and L. K is at the left end. Who is at the right end?~L~M~K~Order is K, M, L
+D is left of E. F is right of E. Who is at the left end?~D~E~F~Order is D, E, F`,
+"Visual Reasoning":`An up arrow turns 180°. It points?~Down~Left~Right~Half a turn
+A right arrow turns 90° clockwise. It points?~Down~Up~Left~Quarter turn
+A left arrow turns 90° clockwise. It points?~Up~Down~Right~Quarter turn
+A down arrow turns 90° anticlockwise. It points?~Right~Left~Up~Quarter turn the other way`,
+"Statement and Conclusion":`All roses are flowers. This is a rose. So?~It is a flower~All flowers are roses~It is red~Every rose is a flower
+No fish can fly. Nemo is a fish. So?~Nemo cannot fly~Nemo can fly~Nemo is a bird~No fish flies
+All squares have 4 sides. A has 3 sides. So?~A is not a square~A is a square~A has 4 sides~A square needs 4 sides
+Some pens are blue. So?~Some blue things are pens~All pens are blue~No pen is red~"Some" works both ways`
+};
+
+const extra={
+"Sentence Rearrangement":`P: goes up Q: The sun R: in the east~QPR~PQR~RQP~The sun goes up in the east
+Q: Every morning, R: she P: jogs~QRP~QPR~PQR~Every morning, she jogs
+P: to the market Q: went R: Mother~RQP~RPQ~QRP~Mother went to the market`,
+"Error Detection":`Wrong word: Each of the boys are tall.~are~Each~tall~Say "is": each takes a singular verb
+Wrong word: She has many furnitures.~furnitures~many~has~Furniture has no plural
+Wrong word: He did not went home.~went~did~home~After "did not" use "go"`,
+"Sentence Completion":`She was tired, ___ she kept working.~but~so~because~It shows contrast
+You can have tea ___ coffee.~or~and~but~It shows a choice
+She is not only smart ___ also kind.~but~and~or~"Not only ... but also"`,
+"Fill in the Blanks":`He has lived here ___ 2015.~since~for~from~"Since" goes with a starting point
+She has lived here ___ five years.~for~since~from~"For" goes with a length of time
+The book is ___ the table.~on~in~at~A surface takes "on"`,
+"Comprehension":`Tom is taller than Sam. Sam is taller than Raj. Who is shortest?~Raj~Sam~Tom~Order: Tom, Sam, Raj
+The library opens at 9 and closes at 5. When is it open?~9 to 5~5 to 9~All day~Stated directly
+Rina saves ₹10 daily. How much in 5 days?~₹50~₹15~₹500~10 × 5 = 50`,
+"Idioms and Phrases":`"Hit the nail on the head" means?~Say exactly the right thing~Hurt your hand~Make a mistake~It means being exactly right
+"Let the cat out of the bag" means?~Reveal a secret~Free a pet~Cause trouble~To tell a secret by accident
+"Cost an arm and a leg" means?~Very expensive~Cause injury~Very cheap~It means a very high price`,
+"Essay Writing":`How many main parts does a good essay have?~Three~Two~Five~Introduction, body, conclusion
+A topic sentence tells the?~Main idea of a paragraph~Title~Ending~It opens the paragraph's idea
+Why use linking words?~To connect ideas~To make it longer~To add rhymes~They guide the reader`,
+"Blood Relation":`Your mother's mother is your?~Grandmother~Aunt~Sister~Mother's mother
+Your brother's daughter is your?~Niece~Cousin~Aunt~A sibling's daughter
+Your wife's brother is your?~Brother-in-law~Uncle~Nephew~Spouse's brother`,
+"Odd One Out":`Odd one: Red, Blue, Green, Chair~Chair~Red~Blue~The others are colours
+Odd one: 8, 27, 64, 50~50~8~27~The others are cubes
+Odd one: Delhi, Mumbai, Paris, Chennai~Paris~Delhi~Mumbai~The others are Indian cities`,
+"Seating Arrangement":`A is left of B. B is left of C. Who is at the right end?~C~A~B~Order A, B, C
+P is between Q and R. Q is at the left end. Who is at the right end?~R~P~Q~Order Q, P, R
+In a row of 5, Ravi is 2nd from the left. How many are on his right?~3~2~4~5 − 2 = 3`,
+"Visual Reasoning":`A right arrow turns 180°. It points?~Left~Up~Right~Half turn
+A left arrow turns 180°. It points?~Right~Up~Down~Half turn
+A down arrow turns 90° clockwise. It points?~Left~Right~Up~Clockwise from down is left`,
+"Statement and Conclusion":`All pens write. This is a pen. So?~It writes~It is red~It is a book~Every pen writes
+Some doctors are teachers. So?~Some teachers are doctors~All doctors are teachers~No teacher is a doctor~"Some" works both ways
+No boy is tall. Ram is a boy. So?~Ram is not tall~Ram is tall~Ram is a girl~No boy is tall`
+};
+
+// Levels 2 and 3: [Level 2 list, Level 3 list]
+const hard={
+"Sentence Rearrangement":[`P: the report Q: The manager R: approved S: yesterday~QRPS~QPRS~SQRP~The manager approved the report yesterday
+P: but he did not give up Q: He failed twice R: and lost money~QRP~QPR~PQR~He failed twice and lost money, but he did not give up
+P: were closed Q: Due to the strike, R: all the schools~QRP~RQP~QPR~Due to the strike, all the schools were closed
+P: to the station Q: She hurried R: to catch the train~QPR~QRP~PQR~She hurried to the station to catch the train
+P: in the library Q: The students R: were studying S: silently~QRSP~QRPS~QPRS~The students were studying silently in the library`,
+`P: Although it was raining Q: the match continued R: without any delay~PQR~QPR~RPQ~Although it was raining, the match continued without any delay
+P: Having finished the work Q: he went out R: for a walk S: in the park~PQRS~PQSR~QPRS~Having finished the work, he went out for a walk in the park
+P: that she had won Q: She was delighted R: to learn~QRP~QPR~RPQ~She was delighted to learn that she had won
+P: Unless you work hard Q: you will not succeed R: in the exam~PQR~QPR~PRQ~Unless you work hard, you will not succeed in the exam
+P: the committee Q: After a long debate, R: rejected S: the proposal~QPRS~QRPS~PQRS~After a long debate, the committee rejected the proposal`],
+"Error Detection":[`Wrong word: Neither of the answers are correct.~are~Neither~correct~"Neither" takes a singular verb: is
+Wrong word: He is senior than me.~than~senior~me~Say "senior to me"
+Wrong word: The news are good.~are~news~good~News is singular: "is"
+Wrong word: She said me the truth.~said~truth~She~Say "told me"
+Wrong word: I have seen him yesterday.~have seen~yesterday~him~A past time needs "saw"`,
+`Wrong word: He is one of the best player in the team.~player~one~team~Say "players" after "one of the"
+Wrong word: If I would have known, I would have come.~would have known~come~If~Say "had known" in the if-part
+Wrong word: She is looking forward to meet you.~meet~looking~to~After "look forward to" use "meeting"
+Wrong word: Scarcely had I reached than it rained.~than~Scarcely~reached~Say "when" with "scarcely"
+Wrong word: The teacher as well as the students were present.~were~teacher~present~The subject is "teacher", so use "was"`],
+"Sentence Completion":[`He worked hard; ___, he failed.~however~therefore~moreover~It shows contrast
+___ it was late, we kept talking.~Although~Because~So~It shows contrast
+She is not rich, ___ she is generous.~yet~so~for~"Yet" shows contrast
+He will pass ___ he studies.~if~but~though~"If" sets a condition
+She left early ___ she could catch the train.~so that~because~although~"So that" gives a purpose`,
+`___ he was ill, he attended the class.~Even though~Since~Therefore~It shows contrast
+Not only did he sing, ___ he danced.~but also~and so~or~"Not only ... but also"
+He ran fast ___ he missed the bus.~yet~so~because~The result was unexpected
+___ the rain, the match went on.~Despite~Although~Because~"Despite" is followed by a noun
+No sooner had he arrived ___ it began to rain.~than~when~then~"No sooner ... than"`],
+"Fill in the Blanks":[`She is fond ___ chocolate.~of~on~with~"Fond of"
+He was accused ___ theft.~of~for~with~"Accused of"
+The meeting is ___ 5 pm.~at~in~on~A time takes "at"
+He is married ___ a doctor.~to~with~by~"Married to"
+I prefer tea ___ coffee.~to~than~over~"Prefer ... to"`,
+`He insisted ___ paying the bill.~on~for~to~"Insist on"
+Neither of them cares ___ the result.~about~on~to~"Care about"
+The thief was caught ___ the act.~in~on~at~"Caught in the act"
+He is senior ___ me.~to~than~from~"Senior to"
+The train is due ___ arrive at six.~to~for~in~"Due to arrive"`],
+"Comprehension":[`Arun left home early to avoid traffic, but he still reached late because of a flat tyre. Why was he late?~A flat tyre~Traffic~Leaving late~The passage names the flat tyre
+The bakery sells bread in the morning and cakes in the evening. When can you buy a cake?~Evening~Morning~Afternoon~Stated directly
+Neha scored 80 in maths and 70 in science. Her total?~150~140~160~80 + 70 = 150
+Rain is good for farmers, but heavy rain can damage crops. What can heavy rain do?~Damage crops~Help farmers~Stop farming~Stated in the passage
+Ravi is older than Sita. Sita is older than Tara. Who is the oldest?~Ravi~Sita~Tara~Order: Ravi, Sita, Tara`,
+`Though the plan was costly, the board approved it because it promised long-term savings. Why was it approved?~Long-term savings~Low cost~Board pressure~"Because" gives the reason
+The author says reading builds vocabulary, but only if the reader notes new words. What is required?~Noting new words~Reading fast~Reading aloud~"Only if" sets the condition
+All the tickets were sold within an hour, although the price was raised. What does it suggest?~High demand~Low demand~Poor quality~Selling out at a higher price shows high demand
+Mira did not study, yet she passed. What is implied?~Passing was unexpected~She studied hard~She failed~"Yet" shows a surprise
+The speaker warns that unless water is saved, shortages will follow. What is the main message?~Save water~Shortages are fine~Water is cheap~The warning asks us to save water`],
+"Idioms and Phrases":[`"Break the ice" means?~Start a conversation~Break something~Feel cold~To ease the first awkwardness
+"Bite the bullet" means?~Face a hard thing bravely~Eat quickly~Be shot~To accept something unpleasant
+"Call it a day" means?~Stop working~Name a day~Wait a day~To end for now
+"Pull someone's leg" means?~Tease someone~Hurt someone~Help someone~To joke with someone
+"Beat around the bush" means?~Avoid the main point~Hit a plant~Walk in a garden~To speak indirectly`,
+`"A blessing in disguise" means?~A good thing that seemed bad~A secret prayer~A hidden gift box~It first looked unlucky
+"The ball is in your court" means?~It is your turn to act~You are playing tennis~You lost~The decision is yours
+"Cut corners" means?~Do something cheaply and carelessly~Make a square~Finish early~To skip proper steps
+"Add fuel to the fire" means?~Make a bad situation worse~Start a fire~Help someone~To increase anger
+"Through thick and thin" means?~In good and bad times~In heavy rain~Very slowly~Under all conditions`],
+"Essay Writing":[`What should an introduction do?~State the topic~Give the final answer~List every example~It opens the essay
+Which sentence suits a conclusion?~In short, regular study brings success.~For example, Ravi studied daily.~First, let us begin.~It sums up the main idea
+Where is the topic sentence usually placed?~Start of a paragraph~End of the essay~In the title~It states the paragraph's idea
+Which word adds a point?~Moreover~However~Therefore~"Moreover" means "also"
+Which word shows contrast?~However~Moreover~Besides~"However" shows a different view`,
+`Which phrase suits a formal essay?~It is widely believed that~Hey, guess what~You know what~It is a formal opening
+A thesis statement is?~The main argument in one sentence~A list of facts~A closing quote~It guides the whole essay
+Which word shows a result?~Therefore~Meanwhile~Although~"Therefore" shows a result
+What should a conclusion avoid?~Adding a new main argument~Summing up~A closing thought~New points belong in the body
+How can you avoid repeating a word?~Use synonyms~Copy sentences~Add more words~Synonyms keep writing fresh`],
+"Blood Relation":[`A is B's brother. B is C's mother. A is C's?~Uncle~Father~Brother~Mother's brother is an uncle
+Pointing to a man, Ria says, "He is my mother's son." He is Ria's?~Brother~Father~Uncle~Mother's son is a brother
+P is Q's father. R is P's mother. R is Q's?~Grandmother~Mother~Aunt~Father's mother
+My father's only brother's son is my?~Cousin~Brother~Uncle~Child of an uncle
+B is A's wife's brother. B is A's?~Brother-in-law~Brother~Uncle~Wife's brother`,
+`Pointing to a lady, Raj says, "She is the daughter of my mother's only son." She is Raj's?~Daughter~Sister~Niece~Mother's only son is Raj himself
+A is B's sister. C is B's mother. D is C's father. A is D's?~Granddaughter~Daughter~Niece~D is A's grandfather
+X's mother is Y's sister. Y's son is Z. X is Z's?~Cousin~Brother~Uncle~Children of siblings are cousins
+P is the brother of Q. Q is the sister of R. P is R's?~Brother~Sister~Uncle~They share the same parents
+A is the father of B. C is B's sister. D is C's mother. D is A's?~Wife~Sister~Mother~She is the mother of A's children`],
+"Odd One Out":[`Odd one: 11, 13, 17, 21~21~11~13~The others are prime
+Odd one: Rose, Lotus, Jasmine, Mango~Mango~Rose~Lotus~The others are flowers
+Odd one: Square, Circle, Triangle, Cube~Cube~Square~Circle~A cube is 3D
+Odd one: Hindi, Tamil, Python, Telugu~Python~Hindi~Tamil~Python is a programming language
+Odd one: 2, 3, 5, 9, 11~9~2~11~The others are prime`,
+`Odd one: 121, 144, 169, 200~200~121~144~The others are squares
+Odd one: Pen, Pencil, Marker, Eraser~Eraser~Pen~Pencil~The others write
+Odd one: 6, 28, 496, 100~100~6~28~The others are perfect numbers
+Odd one: Mercury, Venus, Moon, Mars~Moon~Venus~Mars~The others are planets
+Odd one: 3, 9, 27, 81, 100~100~9~27~The others are powers of 3`],
+"Seating Arrangement":[`A, B, C, D sit in a row. A is at the left end. B is between A and C. D is right of C. Who is at the right end?~D~C~B~Order A, B, C, D
+X is 3rd from the left and 4th from the right in a row. How many are in the row?~6~7~8~3 + 4 − 1 = 6
+Ravi is 5th from the left and 3rd from the right. Total people?~7~8~9~5 + 3 − 1 = 7
+A is right of B. C is right of A. D is left of B. Who is at the left end?~D~B~C~Order D, B, A, C
+Three people face north. P is left of Q. R is right of Q. Who is at the right end?~R~P~Q~Order P, Q, R`,
+`In a row of 40, Rita is 12th from the left. Her position from the right?~29th~28th~30th~40 − 12 + 1 = 29
+A is 7th from the left, B is 9th from the right. After they swap, A is 11th from the left. How many people?~19~20~18~B was 11th from the left, so 11 + 9 − 1 = 19
+Six people in a row. A is left of B but right of C. D is right of B. E is left of C. F is at the right end. Who is 3rd from the left?~A~C~B~Order E, C, A, B, D, F
+10 students stand in a row. How many are between the 3rd from the left and the 4th from the right?~3~4~2~Positions 3 and 7, so 4, 5, 6 are between
+P is 15th from the left and Q is 18th from the right in a row of 40. How many are between them?~7~8~6~Q is at 23. 23 − 15 − 1 = 7`],
+"Visual Reasoning":[`A left arrow turns 90° anticlockwise. It points?~Down~Up~Right~Anticlockwise from left is down
+An up arrow turns 270° clockwise. It points?~Left~Right~Down~270° clockwise = 90° anticlockwise
+A right arrow turns 90° anticlockwise. It points?~Up~Down~Left~Anticlockwise from right is up
+A down arrow turns 180°. It points?~Up~Left~Right~Half turn
+A left arrow turns 270° clockwise. It points?~Down~Up~Right~Left, up, right, down`,
+`An up arrow turns 90° clockwise, then 180°. It points?~Left~Right~Down~Up, right, then left
+A right arrow turns 270° anticlockwise. It points?~Down~Up~Left~Right, up, left, down
+An up arrow turns 45° clockwise. It points to the?~North-east~North-west~South-east~Between up and right
+A clock hand at 12 turns 120° clockwise. It points to?~4~3~5~Each hour is 30°, so 120° is 4 hours
+A clock hand at 3 turns 90° anticlockwise. It points to?~12~6~9~Anticlockwise from 3 is 12`],
+"Statement and Conclusion":[`All birds fly. Penguin is a bird. Taking statements as true, so?~Penguin flies~Penguin is not a bird~Birds do not fly~Use only the given facts
+Some books are novels. All novels are interesting. So?~Some books are interesting~All books are novels~No book is interesting~Those books that are novels are interesting
+All teachers are graduates. Some graduates are singers. So?~Cannot say if teachers are singers~All teachers are singers~No teacher is a singer~The link is not certain
+If it rains, the match is cancelled. The match was not cancelled. So?~It did not rain~It rained~The match was played in rain~If it had rained, it would be cancelled
+All A are B. All B are C. So?~All A are C~All C are A~Some C are not B~A is inside B, and B is inside C`,
+`All dogs are animals. Some animals are wild. So?~Cannot say if any dog is wild~All dogs are wild~No dog is wild~The link is not certain
+Only doctors are allowed. Ria is allowed. So?~Ria is a doctor~Ria is not a doctor~All doctors are Ria~"Only doctors" means every allowed person is a doctor
+No hat is a cap. All caps are red. So?~No cap is a hat~All hats are red~Some hats are caps~"No hat is a cap" works both ways
+Some A are B. Some B are C. So?~No sure link between A and C~All A are C~Some A are C~Two overlaps need not meet
+Either Ravi or Sam won. Ravi did not win. So?~Sam won~Both won~Nobody won~Only one choice is left`]
+};
+
+const points={
+"🔢 Maths (Quants)":`Even + even = even, odd + odd = even, odd × odd = odd|Divisible by 3 or 9 if the digit sum is divisible by 3 or 9|Divisible by 4 if the last two digits are divisible by 4|Prime numbers have exactly two factors: 2, 3, 5, 7, 11, 13
+Prime factorise both numbers first|HCF uses common factors with the smallest powers. LCM uses all factors with the biggest powers|HCF always divides the LCM|Use HCF for "largest equal pieces". Use LCM for "meet again after"
+A filling pipe is positive and an emptying pipe is negative|Net rate = sum of the rates|Time = 1 ÷ net rate|Two pipes taking a and b hours together take ab ÷ (a + b) hours
+Time = Distance ÷ Speed|Average speed over equal distances = 2ab ÷ (a + b)|Relative speed: add for opposite directions, subtract for the same direction|If speed is multiplied by k, time is divided by k
+Crossing a pole: distance = train length|Crossing a platform: distance = train + platform|Two trains: add speeds for opposite directions, subtract for the same direction|Downstream = boat + stream. Upstream = boat − stream
+x% means x/100|Increase by x%: multiply by (100 + x)/100|Common values: 1/2 = 50%, 1/4 = 25%, 1/5 = 20%, 1/8 = 12.5%|Two changes a% and b%: a + b + ab/100
+A ratio a:b means a/b|Multiply or divide both parts by the same number to get an equal ratio|Partnership profit is shared by investment × time|Compound ratio: multiply the ratios together
+The mean price lies between the cheap and costly prices|Cheap : Costly = (Costly − Mean) : (Mean − Cheap)|It works for milk and water, rice mixes and more|Check by multiplying the ratio with the prices
+An equation is like a balance. Do the same to both sides|Collect all x terms on one side|Check by putting your answer back|For word problems, write "let x = ..." first
+The age difference never changes|After n years, add n to every age|n years ago, subtract n from every age|After n years, the total of all ages goes up by n × number of people
+Profit = SP − CP and Loss = CP − SP|SP = CP × (100 + P%) ÷ 100|Discount is calculated on the marked price|Two items sold at the same price, one at x% gain and one at x% loss, always give a loss of x²/100 %
+SI = P × R × T ÷ 100|CI amount = P × (1 + R/100)^T|For the first year, CI = SI|For half-yearly interest, halve the rate and double the time
+Angle of elevation: looking up from the ground|Angle of depression: looking down from a height|sin = opp/hyp, cos = adj/hyp, tan = opp/adj|In a 30°-60°-90° triangle the sides are 1 : √3 : 2
+AP has a common difference. GP has a common ratio|AP sum = n/2 × (first + last)|GP term = a × r^(n−1)|Sum of first n natural numbers = n(n + 1)/2
+n! = n × (n − 1) × ... × 1|nPr = n! ÷ (n − r)!|nCr = n! ÷ (r! × (n − r)!)|nCr = nC(n − r)
+P(event) = favourable ÷ total|P(not event) = 1 − P(event)|A die has 6 outcomes, a coin 2, a pack of cards 52|For independent events, multiply the probabilities
+The minute hand moves 6° per minute|The hour hand moves 0.5° per minute|Angle = difference of 30H and 5.5M. If it is above 180°, subtract it from 360°|The hands make a right angle 44 times in a day
+An ordinary year = 52 weeks + 1 odd day|A leap year = 52 weeks + 2 odd days|A year is a leap year if divisible by 4. Century years must be divisible by 400|Odd days: 0 = Sunday, 1 = Monday, and so on
+Follow BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction|Division and multiplication go left to right|Work inside brackets in the order (), then {}, then []|Write each step on a new line to avoid mistakes`,
+"📖 English (Verbal)":`Find the sentence that introduces the topic first|Pronouns like he, she and it come after the noun they refer to|Look for linking words such as "but", "so" and "also"|Read the final order once to check it makes sense
+Subject and verb must agree: "He goes", "They go"|Keep the tense the same through the sentence|Check prepositions: interested in, afraid of|Use "a" before a consonant sound and "an" before a vowel sound
+Use "and" to add, "but" to contrast, "so" for a result, "because" for a reason|Decide what relationship the sentence needs|Read the sentence again with your choice|Avoid options that change the meaning
+Prepositions: "in" for months and years, "on" for days and dates, "at" for times|Check if the noun is singular or plural|Learn word pairs: make a decision, do homework|Remove clearly wrong options first
+Read the passage twice|Find the keywords of the question in the passage|Avoid extreme options with words like "always" or "never"|The main idea is what the whole passage is about
+Learn idioms with an example sentence|Group them by theme, such as money or work|Guess the meaning from the context|Never translate an idiom word by word
+Introduction: state the topic clearly|Body: 2 to 3 paragraphs, each with a point and an example|Conclusion: sum up and finish|Keep sentences short and simple`,
+"🧠 Reasoning":`Write A = 1 to Z = 26 for quick checking|Opposite letters in the alphabet add up to 27|Look for forward or backward shifts|Check each letter separately
+Father's or mother's brother is an uncle|Father's or mother's sister is an aunt|A brother's or sister's child is a nephew or niece|A spouse's brother or sister is an in-law
+There are four main directions: north, east, south, west|A right turn from north faces east|Use Pythagoras for the straight-line distance|Morning shadows fall to the west, evening shadows to the east
+Check the difference between terms first|If differences are not equal, check the differences of the differences|Also test multiplication, squares and cubes|For alternating series, split odd and even places
+Check the category first, such as fruit or animal|Then check number properties: prime, even, square|Check meaning and spelling|Exactly one item should not fit
+Draw the positions first|In a row, left and right depend on the viewer|In a circle, left and right depend on which way people face|Mark the sure clues first
+Rotation can be 90°, 180° or 270°|A mirror image flips left and right|Count shapes, sides and shading|Track one change at a time
+All A are B means A is inside B|Some A are B means the two circles overlap|No A is B means the circles are separate|Draw a Venn diagram, then check each conclusion`};
+const tips={
+"🔢 Maths (Quants)":`Learn last-digit cycles: 2→2,4,8,6. 3→3,9,7,1. 7→7,9,3,1.
+LCM × HCF = product of the two numbers.
+A filling pipe is positive and an emptying pipe is negative. Add their rates.
+km/h to m/s: multiply by 5/18. m/s to km/h: multiply by 18/5.
+Crossing a platform: distance = train length + platform length.
+10% is dividing by 10. 5% is half of that. Build other values from these.
+Find the value of one part first: total ÷ total parts.
+Draw the cross: costly − mean on one side, mean − cheap on the other.
+Do the same thing to both sides. Check by putting x back in.
+The difference between two ages never changes.
+Profit and loss % always use cost price as the base.
+For 2 years, CI − SI = P × (R/100)².
+Remember tan 30° = 1/√3, tan 45° = 1, tan 60° = √3.
+AP: a + (n−1)d. GP: a × r^(n−1).
+Order matters → permutation. Order does not matter → combination.
+Probability is always between 0 and 1.
+The hands overlap 11 times in 12 hours.
+An ordinary year has 1 odd day. A leap year has 2.
+BODMAS: Brackets, Orders, Division and Multiplication, Addition and Subtraction.`,
+"📖 English (Verbal)":`Find the part that cannot start a sentence and the part that must end it.
+Read the sentence in your head. The wrong part often sounds wrong.
+"but" shows contrast, "so" shows result, "because" shows reason.
+Learn fixed pairs: good at, afraid of, depend on.
+Underline names and numbers while reading the passage.
+Make your own sentence for each new idiom.
+Spend 2 minutes planning before writing.`,
+"🧠 Reasoning":`Write A=1 to Z=26 at the top of your page.
+Draw a family tree: squares for males, circles for females.
+On your drawing, North is up and East is right.
+If differences are not equal, check the differences of the differences.
+Check the category first, then number properties.
+Start with the clue that fixes an exact place.
+Clockwise is the direction the clock hands move.
+"Some" never becomes "all".`};
+
+// Question pool for a topic and level (bank topics only)
+function bankPool(n,L){return L===1?(bank[n]+"\n"+extra[n]).split("\n").map(l=>l.split("~")):hard[n][L-2].split("\n").map(l=>l.split("~"))}
+
+function buildFinal(L){
+  const names=[...Object.keys(gen),...Object.keys(bank)].sort(()=>Math.random()-.5).slice(0,20);
+  return names.map(n=>{
+    const lv=L||r(1,3);
+    if(gen[n])return gen[n](lv);
+    const p=bankPool(n,lv);
+    return p[r(0,p.length-1)];
+  });
+}
+function makeSet(name,original,L){
+  if(gen[name]){
+    const out=[],used=new Set();
+    for(let i=0;out.length<8&&i<100;i++){const x=gen[name](L);if(!used.has(x[0])){used.add(x[0]);out.push(x)}}
+    return out;
+  }
+  const pool=bankPool(name,L);
+  if(L===1)pool.unshift(original);
+  return pool.sort(()=>Math.random()-.5).slice(0,8);
+}
+function startQuiz(s,i){
+  const name=data[s].split("\n")[i].split("~")[0];
+  clear(name+" quiz");
+  box("Choose a difficulty level.");
+  add("⭐ Level 1 – Easy",()=>playQuiz(s,i,1));
+  add("⭐⭐ Level 2 – Medium",()=>playQuiz(s,i,2));
+  add("⭐⭐⭐ Level 3 – Hard",()=>playQuiz(s,i,3));
+  add("⬅ Back to topic",()=>topic(s,i),"nav");
+}
+function playQuiz(s,i,L){
+  const a=data[s].split("\n")[i].split("~");
+  topicQuiz(s,i,makeSet(a[0],a.slice(3),L),0,0,L);
+}
+function topicQuiz(s,i,set,n,score,L){
+  const name=data[s].split("\n")[i].split("~")[0];
+  if(n===set.length){
+    clear(`${name} · Level ${L}`);box(`${score} out of ${set.length} correct`);
+    add("🔄 New quiz",()=>playQuiz(s,i,L));
+    add("🎚 Change level",()=>startQuiz(s,i));
+    add("⬅ Back to topic",()=>topic(s,i),"nav");return;
+  }
+  clear(`${name} · L${L} · ${n+1} of ${set.length}`);
+  ask(...set[n],ok=>add(n+1<set.length?"Next ➡":"See score",()=>topicQuiz(s,i,set,n+1,score+(ok?1:0),L),"nav"));
+  add("⬅ Back to topic",()=>topic(s,i),"nav");
+}
+
+home();
+</script>
+</body>
+</html>
